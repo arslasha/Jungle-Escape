@@ -1,0 +1,40 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[MemoryCaptures]/
+/Assets/AssetStoreTools*
+/Assets/Plugins/Editor/JetBrains*
+/ExportedObj/
+.vs/
+.gradle/
+ExportMesh/
+.DS_Store
+*.csproj
+*.unitypackage
+*.sln
+*.userprefs
+*.pidb
+*.booproj
+*.svntmp
+*.user
+*.suo
+*.userprefs
+*.fdbcache
+*.bak
+*.apk
+*.unityexp
+*.bundle
+*.app
+*.cat
+*.out
+*.exe
+*.dll
+*.pdb
+*.mdb
+*.meta
+# Но .meta файлы в Unity ВАЖНЫ, поэтому их обычно НЕ скрывают. 
+# В профессиональной разработке .meta файлы ВСЕГДА коммитят.
+# Удалим правило для .meta
